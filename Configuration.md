@@ -16,10 +16,12 @@ The configuration is passed to the application in Drupal style (but Drupal is no
   </script>
 </body>
 ````
+**IMPORTANT:** It is no longer supported, to load configuration and translation async due to performance reasons.
 
-### <a name="docs-config"></a> Documentation ```cookiesjsr-config.json```
 
-In the config file are two objects expected: ```config```, ```services``` and optinal ```translation```.
+### <a name="docs-config"></a> Documentation 
+
+In the config file are two objects expected: ```config```, ```services``` and ```translation```.
 
 #### The config object
 In ```config``` you define some options about the
@@ -67,18 +69,17 @@ In ```config``` you define some options about the
 
 #### <a name="services-object"></a> The services object
 
-The ```services``` object is a simple homogeneous structure of multiple service groups containing the services that users have to accept or deny.
+The ```services``` object is a simple homogeneous structure of multiple service groups containing the services that users have to accept or deny. The groups contains three properties: id (string), services (array of objects) and weight (integer).
 
 ```json
 {
    "services": {
       "group_1": {
          "id": "group_1",
-         "services": [{"service_1": "..."}, {"service_2": "..."}, {"...": "..."} ]
+         "services": [{"service_1": ...}, {...}, {...} ],
+         "weight": 1,
       },
-      "group_2": {
-         "...": "..."
-      }
+      "group_2": {...}
    }
 }
 ```

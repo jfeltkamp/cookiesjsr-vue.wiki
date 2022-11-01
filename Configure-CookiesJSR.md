@@ -1,6 +1,6 @@
 # Add your config
 
-The configuration is passed to the application in Drupal style (but Drupal is not required). The app expects a JSON script tag in the body of the page (alternatively pass configuration in the global window object `window.drupalSettings.cookiesjsr`).
+The configuration is passed to the application in Drupal style (but Drupal is not required). The app expects a JSON script tag in the body of each page (alternatively pass configuration in the global window object `window.drupalSettings.cookiesjsr`).
 
 (Inspect the file `/public/index.html` if you are looking for an example.)
 
